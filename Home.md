@@ -2,8 +2,8 @@
 
 ### Организация
 * GET /api/organizations/ - все, пример [тут](https://github.com/web-search-for-the-nearest-hospitals/backend/wiki#пример)
-* GET /api/organizations/<org_id> - все
-* GET /api/organizations/nearest/?lat=<lat>&long=<long> - все
+* GET /api/organizations/<org_id> - все, пример [тут](https://github.com/web-search-for-the-nearest-hospitals/backend/wiki#пример)
+* GET /api/organizations/nearest/?lat=<lat>&long=<long> - все, пример [тут](https://github.com/web-search-for-the-nearest-hospitals/backend/wiki#пример)
 * POST /api/organizations/ - представитель больнички, админ
 * PATCH /api/organizations/<org_id> - представитель больнички, админ
 * DELETE /api/organizations/<org_id> - админ
@@ -50,6 +50,7 @@
 Наверное имеет смысл сделать, чтобы пользователь не мог самостоятельно менять запись, это должен сделать админ
 
 #### Пример
+GET /api/organizations/  &  GET /api/organizations/nearest/?lat=<lat>&long=<long>
 ```
 {
     "count": 100,
@@ -77,5 +78,33 @@
                             ]
         },
     ]
+}
+```
+
+GET /api/organizations/<org_id>
+```
+{   
+    "id": 133,
+    "full_name": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"НАВЕРНОЕ\"",
+    "short_name": "\"НАВЕРНОЕ\"",
+    "inn": "815314705048",
+    "factual_address": "АЛЛЕЯ БАННАЯ 1262, ЖИЗДРА, АЛТАЙ, 290698",
+    "region_code": "75",
+    "longitude": 120.510051,
+    "latitude": -87.282073,
+    "site": "https://layer.coop/",
+    "email": null,
+    "specialties": [
+                       {
+                       "skill" : "Врач-гериатр",
+                       "code" : "31.08.31",
+                       "work_at" : "<здесь надо подумать как хранить время>"
+                       },
+                       {
+                       "skill" : "Врач-диабетолог",
+                       "code" : "31.08.33",
+                       "work_at" : "<здесь надо подумать как хранить время>"
+                       },
+                   ]
 }
 ```
