@@ -1,7 +1,7 @@
 # Идеальное API
 
 ### Организация
-* GET /api/organizations/ - все
+* GET /api/organizations/ - все, пример [тут](https://github.com/web-search-for-the-nearest-hospitals/backend/wiki#пример)
 * GET /api/organizations/<org_id> - все
 * GET /api/organizations/nearest/?lat=<lat>&long=<long> - все
 * POST /api/organizations/ - представитель больнички, админ
@@ -49,4 +49,21 @@
 
 Наверное имеет смысл сделать, чтобы пользователь не мог самостоятельно менять запись, это должен сделать админ
 
+#### Пример
 
+{
+    "count": 100,
+    "next": "http://127.0.0.1:8000/api/organizations/?page=2",
+    "previous": null,
+    "results": [
+        {
+            "full_name": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"АЭРОПОРТ\"",
+            "short_name": "\"АЭРОПОРТ\"",
+            "inn": "915600935905",
+            "factual_address": "АЛЛЕЯ ПИСЦОВАЯ 253, КРАСНОСЛОБОДСК, КАЛМЫКИЯ, 794459",
+            "longitude": -138.413189,
+            "latitude": -41.01439,
+            "site": "https://destiny.ca/",
+            "email": null
+        },
+}
