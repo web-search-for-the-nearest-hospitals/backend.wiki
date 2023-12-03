@@ -1,4 +1,4 @@
-# Идеальное API
+## Методы API
 
 ### Организация
 * GET /api/organizations/ - все, пример [тут](https://github.com/web-search-for-the-nearest-hospitals/backend/wiki#Организации-GET)
@@ -48,6 +48,8 @@
 
 
 Наверное имеет смысл сделать, чтобы пользователь не мог самостоятельно менять запись, это должен сделать админ
+
+## Примеры API
 
 #### Организации-GET
 GET /api/organizations/  &  GET /api/organizations/nearest/?lat=<lat>&long=<long>
