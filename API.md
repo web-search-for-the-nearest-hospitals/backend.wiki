@@ -60,24 +60,37 @@ GET /api/organizations/  &  GET /api/organizations/nearest/?lat=<lat>&long=<long
     "previous": null,
     "results": [
         {
-            "full_name": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"АЭРОПОРТ\"",
-            "short_name": "\"АЭРОПОРТ\"",
-            "inn": "915600935905",
-            "factual_address": "АЛЛЕЯ ПИСЦОВАЯ 253, КРАСНОСЛОБОДСК, КАЛМЫКИЯ, 794459",
-            "longitude": -138.413189,
-            "latitude": -41.01439,
-            "site": "https://destiny.ca/",
-            "email": null,
-            "specialties" : [
-                               {
-                                  "name": "Токсикология",
-                                  "code": "31-08-03",
-                               },
-                               {
-                                  "name": "Диетология",
-                                  "code": "31-08-34",
-                               },
-                            ]
+            "id": 47,
+            "full_name": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"ВОЗДУШНЫЙ\"",
+            "short_name": "\"ВОЗДУШНЫЙ\"",
+            "factual_address": "АЛЛЕЯ СУХАРЕВСКАЯ М. 974, МИАСС, ДАГЕСТАН, 505284",
+            "longitude": 143.92331,
+            "latitude": -11.649166,
+            "site": "https://classifieds.uk/",
+            "specialties": [
+                {
+                    "name": "Акушерство и гинекология",
+                    "code": "31-08-01"
+                },
+                {
+                    "name": "Детская хирургия",
+                    "code": "31-08-16"
+                },
+                {
+                    "name": "Токсикология",
+                    "code": "31-08-03"
+                }
+            ]
+        },
+        {
+            "id": 58,
+            "full_name": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"ВОТ\"",
+            "short_name": "\"ВОТ\"",
+            "factual_address": "УЛ. СЕМЕНОВСКИЙ ВАЛ 866, ЗЕЛЕНОГОРСК, КОСТРОМСКАЯ ОБЛАСТЬ, 086694",
+            "longitude": -37.008998,
+            "latitude": 68.81583,
+            "site": "https://geology.lt/",
+            "specialties": []
         },
     ]
 }
