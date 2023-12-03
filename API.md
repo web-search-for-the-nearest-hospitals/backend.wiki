@@ -15,8 +15,8 @@
 
 ### Специальность врача
 Данные берем [отсюда](https://base.garant.ru/70480868/7dede6ac8f25be619ed07c17ed1c62c9/)
-* GET /api/specialties/ - все
-* GET /api/specialties/<specialty_code> - все
+* GET /api/specialties/ - все, пример [тут](https://github.com/web-search-for-the-nearest-hospitals/backend/wiki#Специальности-GET)
+* GET /api/specialties/<specialty_code> - все, пример [тут](https://github.com/web-search-for-the-nearest-hospitals/backend/wiki#Специальность-GET)
 
 ***
 
