@@ -16,7 +16,7 @@
 ### Специальность врача
 Данные берем [отсюда](https://base.garant.ru/70480868/7dede6ac8f25be619ed07c17ed1c62c9/)
 * GET /api/specialties/ - все
-* GET /api/specialties/<specialty_id> - все
+* GET /api/specialties/<code> - все
 
 ***
 
