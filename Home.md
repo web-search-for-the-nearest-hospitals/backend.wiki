@@ -1,9 +1,9 @@
 # Идеальное API
 
 ### Организация
-* GET /api/organizations/ - все, пример [тут](https://github.com/web-search-for-the-nearest-hospitals/backend/wiki#пример)
-* GET /api/organizations/<org_id> - все, пример [тут](https://github.com/web-search-for-the-nearest-hospitals/backend/wiki#пример)
-* GET /api/organizations/nearest/?lat=<lat>&long=<long> - все, пример [тут](https://github.com/web-search-for-the-nearest-hospitals/backend/wiki#пример)
+* GET /api/organizations/ - все, пример [тут](https://github.com/web-search-for-the-nearest-hospitals/backend/wiki#Организации-GET)
+* GET /api/organizations/<org_id> - все, пример [тут](https://github.com/web-search-for-the-nearest-hospitals/backend/wiki#Организация-GET)
+* GET /api/organizations/nearest/?lat=<lat>&long=<long> - все, пример [тут](https://github.com/web-search-for-the-nearest-hospitals/backend/wiki#Организации-GET)
 * POST /api/organizations/ - представитель больнички, админ
 * PATCH /api/organizations/<org_id> - представитель больнички, админ
 * DELETE /api/organizations/<org_id> - админ
@@ -49,7 +49,7 @@
 
 Наверное имеет смысл сделать, чтобы пользователь не мог самостоятельно менять запись, это должен сделать админ
 
-#### Пример
+#### Организации-GET
 GET /api/organizations/  &  GET /api/organizations/nearest/?lat=<lat>&long=<long>
 ```
 {
@@ -80,7 +80,7 @@ GET /api/organizations/  &  GET /api/organizations/nearest/?lat=<lat>&long=<long
     ]
 }
 ```
-
+#### Организация-GET
 GET /api/organizations/<org_id>
 ```
 {   
@@ -96,15 +96,15 @@ GET /api/organizations/<org_id>
     "email": null,
     "specialties": [
                        {
+                            "code" : "31.08.31",
                             "name": "Гериатрия",
                             "skill" : "Врач-гериатр",
-                            "code" : "31.08.31",
                             "work_at" : "<здесь надо подумать как хранить время>"
                        },
                        {
+                            "code" : "31.08.33",
                             "name": :Диабетология",
                             "skill" : "Врач-диабетолог",
-                            "code" : "31.08.33",
                             "work_at" : "<здесь надо подумать как хранить время>"
                        },
                    ]
