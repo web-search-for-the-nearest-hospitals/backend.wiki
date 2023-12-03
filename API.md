@@ -1,9 +1,9 @@
 ## Методы API
 
 ### Организация
-* GET /api/organizations/ - все, пример [тут](https://github.com/web-search-for-the-nearest-hospitals/backend/wiki#Организации-GET)
-* GET /api/organizations/<org_id> - все, пример [тут](https://github.com/web-search-for-the-nearest-hospitals/backend/wiki#Организация-GET)
-* GET /api/organizations/nearest/?lat=<lat>&long=<long> - все, пример [тут](https://github.com/web-search-for-the-nearest-hospitals/backend/wiki#Организации-GET)
+* GET /api/organizations/ - все, пример [тут](https://github.com/web-search-for-the-nearest-hospitals/backend/wiki/API#Организации-GET)
+* GET /api/organizations/<org_id> - все, пример [тут](https://github.com/web-search-for-the-nearest-hospitals/backend/wiki/API#Организация-GET)
+* GET /api/organizations/nearest/?lat=<lat>&long=<long> - все, пример [тут](https://github.com/web-search-for-the-nearest-hospitals/backend/wiki/API#Организации-GET)
 * POST /api/organizations/ - представитель больнички, админ
 * PATCH /api/organizations/<org_id> - представитель больнички, админ
 * DELETE /api/organizations/<org_id> - админ
@@ -15,8 +15,8 @@
 
 ### Специальность врача
 Данные берем [отсюда](https://base.garant.ru/70480868/7dede6ac8f25be619ed07c17ed1c62c9/)
-* GET /api/specialties/ - все, пример [тут](https://github.com/web-search-for-the-nearest-hospitals/backend/wiki#Специальности-GET)
-* GET /api/specialties/<specialty_code> - все, пример [тут](https://github.com/web-search-for-the-nearest-hospitals/backend/wiki#Специальность-GET)
+* GET /api/specialties/ - все, пример [тут](https://github.com/web-search-for-the-nearest-hospitals/backend/wiki/API#Специальности-GET)
+* GET /api/specialties/<specialty_code> - все, пример [тут](https://github.com/web-search-for-the-nearest-hospitals/backend/wiki/API#Специальность-GET)
 
 ***
 
