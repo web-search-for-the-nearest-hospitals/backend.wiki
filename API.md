@@ -54,42 +54,56 @@
 GET /api/organizations/?lat=lat&long=long
 ```
 {
-    "count": 100,
+    "count": 25,
     "next": "http://127.0.0.1:8000/api/organizations/?page=2",
     "previous": null,
     "results": [
         {
-            "id": 47,
-            "full_name": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"ВОЗДУШНЫЙ\"",
-            "short_name": "\"ВОЗДУШНЫЙ\"",
-            "factual_address": "АЛЛЕЯ СУХАРЕВСКАЯ М. 974, МИАСС, ДАГЕСТАН, 505284",
-            "longitude": 143.92331,
-            "latitude": -11.649166,
-            "site": "https://classifieds.uk/",
-            "specialties": [
-                {
-                    "name": "Акушерство и гинекология",
-                    "code": "31-08-01"
-                },
-                {
-                    "name": "Детская хирургия",
-                    "code": "31-08-16"
-                },
-                {
-                    "name": "Токсикология",
-                    "code": "31-08-03"
-                }
-            ]
+            "full_name": "Без специальностей Организация",
+            "short_name": "Postman ORG EMPTY inc",
+            "inn": "111111111111",
+            "factual_address": "g. Yaroslavl",
+            "region_code": "95",
+            "date_added": "2023-12-04T16:57:25.220801+03:00",
+            "longitude": 36.245189,
+            "latitude": 54.524344,
+            "site": "http://rofel.fm",
+            "email": "rofel@rofel.ru",
+            "specialties": []
         },
         {
-            "id": 58,
-            "full_name": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"ВОТ\"",
-            "short_name": "\"ВОТ\"",
-            "factual_address": "УЛ. СЕМЕНОВСКИЙ ВАЛ 866, ЗЕЛЕНОГОРСК, КОСТРОМСКАЯ ОБЛАСТЬ, 086694",
-            "longitude": -37.008998,
-            "latitude": 68.81583,
-            "site": "https://geology.lt/",
-            "specialties": []
+            "full_name": "Организация из Постмана Test",
+            "short_name": "Postman ORG inc",
+            "inn": "111111111111",
+            "factual_address": "g. Yaroslavl",
+            "region_code": "95",
+            "date_added": "2023-12-04T17:08:48.652190+03:00",
+            "longitude": 36.245189,
+            "latitude": 54.524344,
+            "site": "http://rofel.fm",
+            "email": "rofel@rofel.ru",
+            "specialties": [
+                {
+                    "code": "31-08-01",
+                    "name": "Акушерство и гинекология",
+                    "skill": "Врач-акушер-гинеколог",
+                    "working_hours": [
+                        "15:00-18:00",
+                        "21:00-23:00"
+                    ],
+                    "day_of_the_week": 4
+                },
+                {
+                    "code": "31-08-16",
+                    "name": "Детская хирургия",
+                    "skill": "Врач-детский хирург",
+                    "working_hours": [
+                        "10:00-18:00",
+                        "20:00-23:00"
+                    ],
+                    "day_of_the_week": 1
+                }
+            ]
         },
     ]
 }
@@ -98,15 +112,15 @@ GET /api/organizations/?lat=lat&long=long
 GET /api/organizations/<org_id>
 ```
 {
-    "full_name": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"ВОЗДУШНЫЙ\"",
-    "short_name": "\"ВОЗДУШНЫЙ\"",
-    "inn": "988314056406",
-    "date_added": "2023-12-03T10:27:49.653926+03:00",
-    "factual_address": "АЛЛЕЯ СУХАРЕВСКАЯ М. 974, МИАСС, ДАГЕСТАН, 505284",
-    "region_code": "45",
-    "longitude": 143.92331,
-    "latitude": -11.649166,
-    "site": "https://classifieds.uk/",
+    "full_name": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"ВЕЩИЙ\"",
+    "short_name": "\"ВЕЩИЙ\"",
+    "inn": "194648554711",
+    "factual_address": "АЛЛЕЯ ВНУКОВО АЭРОПОРТ 230, СЕРДОБСК, КАБАРДИНО-БАЛКАРИЯ, 579853",
+    "region_code": "00",
+    "date_added": "2023-12-04T11:19:33.574328+03:00",
+    "longitude": -19.985634,
+    "latitude": 37.09112,
+    "site": "https://reserved.nz/",
     "email": null,
     "specialties": [
         {
@@ -114,29 +128,18 @@ GET /api/organizations/<org_id>
             "name": "Акушерство и гинекология",
             "skill": "Врач-акушер-гинеколог",
             "working_hours": [
-                "15:00-18:00",
-                "21:00-23:00"
+                "10:00-18:00"
             ],
             "day_of_the_week": 1
         },
         {
-            "code": "31-08-16",
-            "name": "Детская хирургия",
-            "skill": "Врач-детский хирург",
-            "working_hours": [
-                "12:00-15:00",
-                "16:00-21:00"
-            ],
-            "day_of_the_week": 4
-        },
-        {
-            "code": "31-08-03",
-            "name": "Токсикология",
-            "skill": "Врач-токсиколог",
+            "code": "32-08-12",
+            "name": "Эпидемиология",
+            "skill": "Врач-эпидемиолог",
             "working_hours": [
                 "15:00-18:00"
             ],
-            "day_of_the_week": 1
+            "day_of_the_week": 3
         }
     ]
 }
