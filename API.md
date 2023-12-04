@@ -1,9 +1,8 @@
 ## Методы API
 
 ### Организация
-* GET /api/organizations/ - все, пример [тут](https://github.com/web-search-for-the-nearest-hospitals/backend/wiki/API#Организации-GET)
+* GET /api/organizations/?lat=lat&long=long - все, пример [тут](https://github.com/web-search-for-the-nearest-hospitals/backend/wiki/API#Организации-GET)
 * GET /api/organizations/<org_id> - все, пример [тут](https://github.com/web-search-for-the-nearest-hospitals/backend/wiki/API#Организация-GET)
-* GET /api/organizations/nearest/?lat=<lat>&long=<long> - все, пример [тут](https://github.com/web-search-for-the-nearest-hospitals/backend/wiki/API#Организации-GET)
 * POST /api/organizations/ - представитель больнички, админ
 * PATCH /api/organizations/<org_id> - представитель больнички, админ
 * DELETE /api/organizations/<org_id> - админ
@@ -52,7 +51,7 @@
 ## Примеры API
 
 #### Организации-GET
-GET /api/organizations/  &  GET /api/organizations/nearest/?lat=<lat>&long=<long>
+GET /api/organizations/?lat=lat&long=long
 ```
 {
     "count": 100,
