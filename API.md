@@ -377,11 +377,11 @@ GET /api/towns/1/
   "confirm_password": "secure_password"
 }
 ```
-### Вход в систему:
+### Вход в систему: (
 
 ```
 {
-  `"username": "john_doe",`
+  `"email": "ivvanov",`
   `"password": "secure_password"`
 }
 ```
