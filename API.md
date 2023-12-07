@@ -1,11 +1,16 @@
 ## Методы API
 
 ### Организация
-* GET /api/organizations/?lat=lat&long=long - все, пример [тут](https://github.com/web-search-for-the-nearest-hospitals/backend/wiki/API#Организации-GET)
+* GET /api/organizations/ - все, пример [тут](https://github.com/web-search-for-the-nearest-hospitals/backend/wiki/API#Организации-GET)
 * GET /api/organizations/<org_UUID> - все, пример [тут](https://github.com/web-search-for-the-nearest-hospitals/backend/wiki/API#Организация-GET)
 * POST /api/organizations/ - представитель больнички, админ
 * PATCH /api/organizations/<org_UUID> - представитель больнички, админ
 * DELETE /api/organizations/<org_UUID> - админ
+
+Фильтры организаций:
+* ?specialties=наименование - наименование специальности
+* ?districts=id районов через запятую либо один район - районы
+* ?lat=широта&long=долгота - координаты
 
 ***
 
