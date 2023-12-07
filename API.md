@@ -367,9 +367,14 @@ GET /api/towns/1/
 
 ```
 {
-  `"username": "john_doe",`
-  `"password": "secure_password",`
-  `"role": "user"`
+  "first_name": "Vas",
+  "last_name": "Nas",
+  "email": "vans@example.com",
+  "phone": "84955555555",
+  "date_of_birth": "1990-01-01",
+  "allergens": ["Pollen", "Penicillin"],
+  "password": "secure_password",
+  "confirm_password": "secure_password"
 }
 ```
 ### Вход в систему:
@@ -400,10 +405,12 @@ GET /api/towns/1/
 ```
 ### Обновление информации о пользователе:
 
+```
 {
   "name": "Ivan Ivanodv",
   "email": "wer@das.ru",
   "phone": "87877888772"
 }
+```
 
 
