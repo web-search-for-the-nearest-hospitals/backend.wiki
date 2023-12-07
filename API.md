@@ -26,6 +26,34 @@
 * GET /api/towns/ - все, пример [тут](https://github.com/web-search-for-the-nearest-hospitals/backend/wiki/API#Города-GET)
 * GET /api/towns/<town_id>/ - все, пример [тут](https://github.com/web-search-for-the-nearest-hospitals/backend/wiki/API#Город-GET)
 
+### Регистрация и авторизация:
+
+* POST /api/register - Регистрация нового пользователя.
+* POST /api/login - Вход в систему.
+### Профиль пользователя:
+
+* GET /api/user/profile - Получение информации о текущем пользователе.
+* PUT /api/user/profile - Обновление информации о пользователе.
+### Ролевые действия обычного пользователя:
+
+* POST /api/reviews - Создание отзыва о больнице.
+* GET /api/reviews - Получение списка отзывов пользователя.
+* DELETE /api/reviews/{review_id} - Удаление своего отзыва.
+### Ролевые действия представителя больницы:
+
+* GET /api/organizations/profile - Получение профиля своей больницы.
+* PUT /api/organizations/profile - Обновление информации о своей больнице.
+* GET /api/organizations/reviews - Получение отзывов о своей больнице.
+### Ролевые действия пользователя-автора записи:
+
+* POST /api/appointments - Создание новой записи в больницу.
+* GET /api/appointments - Получение списка своих записей.
+* DELETE /api/appointments/{appointment_id} - Отмена своей записи.
+
+### Дополнительные действия (только для администратора):
+
+* GET /api/users - Получение списка пользователей (только для администратора).
+* DELETE /api/users/{user_id} - Удаление пользователя (только для администратора).
 
 ## Примеры API
 
@@ -333,4 +361,49 @@ GET /api/towns/1/
     ]
 }
 ```
+
+### Регистрация нового пользователя:
+
+
+```
+{
+  `"username": "john_doe",`
+  `"password": "secure_password",`
+  `"role": "user"`
+}
+```
+### Вход в систему:
+
+```
+{
+  `"username": "john_doe",`
+  `"password": "secure_password"`
+}
+```
+### Создание отзыва о больнице:
+
+```
+{
+  "hospital_id": 123,
+  "rating": 4.5,
+  "comment": "Отличное обслуживание, все врачи очень внимательные."
+}
+```
+
+### Создание новой записи в больницу:
+```
+{
+  "hospital_id": 123,
+  "appointment_date": "2023-12-15",
+  "reason": "Общая консультация"
+}
+```
+### Обновление информации о пользователе:
+
+{
+  "name": "Ivan Ivanodv",
+  "email": "wer@das.ru",
+  "phone": "87877888772"
+}
+
 
