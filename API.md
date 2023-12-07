@@ -3,7 +3,7 @@
 ### Организация
 * GET /api/organizations/ - все, пример [тут](https://github.com/web-search-for-the-nearest-hospitals/backend/wiki/API#Организации-GET)
 * GET /api/organizations/<org_UUID> - все, пример [тут](https://github.com/web-search-for-the-nearest-hospitals/backend/wiki/API#Организация-GET)
-* POST /api/organizations/ - представитель больнички, админ
+* POST /api/organizations/ - представитель больнички, админ, пример [тут](https://github.com/web-search-for-the-nearest-hospitals/backend/wiki/API#Организация-POST)
 * PATCH /api/organizations/<org_UUID> - представитель больнички, админ
 * DELETE /api/organizations/<org_UUID> - админ
 
@@ -163,6 +163,54 @@ GET /api/organizations/<org_UUID>
             "day_of_the_week": 4
         }
     ]
+}
+```
+
+### Организация-POST
+POST /api/organizations/
+```
+{
+    "full_name": "Организация из постмана",
+    "short_name": "Postman ORG inc",
+    "inn": "111111111111",
+    "factual_address": "ул. Приятная 11",
+    "longitude" : 36.245189,
+    "latitude": 54.524344,
+    "site": "http://rofel.fm",
+    "email": "rofel@rofel.ru",
+    "is_gov": false,
+    "is_full_time": true,
+    "town": {
+        "id": 1,
+        "name": "Калуга"
+    },
+    "district": {
+        "id": 1,
+        "name": "Ленинский"
+    },
+    "about": "Мы - лучшая клиника планеты ОЗ",
+    "specialties" : [
+                {
+                    "name": "Акушерство и гинекология",
+                    "skill": "Врач-акушер-гинеколог",
+                    "code": "31-08-01",
+                    "working_hours": [
+                        "15:00-18:00",
+                        "21:00-23:00"
+                    ],
+                    "day_of_the_week": 4
+                },
+                {
+                    "name": "Детская хирургия",
+                    "skill": "Врач-детский хирург",
+                    "code": "31-08-16",
+                    "working_hours": [
+                        "10:00-18:00",
+                        "20:00-23:00"
+                    ],
+                    "day_of_the_week": 1
+                }
+            ]
 }
 ```
 
