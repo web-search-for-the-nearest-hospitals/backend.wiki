@@ -26,8 +26,6 @@ P.S. НУЖНО ВОЗВРАЩАТЬ ГОРОД И РАЙОН ОРГАНИЗАЦ
 
 * GET /api/towns/ - все
 * GET /api/towns/<town_id>/ - все, (тут мы возвращаем имеющиеся районы в городе)
-* POST /api/towns/ - админ
-* PATCH /api/towns/<town_id> - админ
 
 
 ## Примеры API
