@@ -6,6 +6,7 @@
 * POST /api/organizations/ - представитель больнички, админ, пример [тут](https://github.com/web-search-for-the-nearest-hospitals/backend/wiki/API#Организация-POST)
 * PATCH /api/organizations/<org_UUID> - представитель больнички, админ
 * DELETE /api/organizations/<org_UUID> - админ
+* GET /api/organizations/my_orgs - Получение списка больниц для представителя больницы
 
 Фильтры организаций:
 * ?specialties=наименование - наименование специальности
